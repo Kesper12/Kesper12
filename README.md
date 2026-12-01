@@ -39,8 +39,8 @@ Berikut adalah beberapa teknologi yang sedang saya pelajari dan eksplorasi:
 
 Saya sangat terbuka untuk berdiskusi, belajar bersama, atau berkolaborasi dalam proyek pemrograman. Jangan ragu untuk menyapa!
 
-- **GitHub:** [@Kesper12](https://github.com/Kesper12)
-- **LinkedIn:** Mochammad Rafa Syah.(https://linkedin.com/in/mochammad-syah) 
+- **GitHub:** @Kesper12(https://github.com/Kesper12)
+- **LinkedIn:** Mochammad Rafa Syah.([https://linkedin.com/in/mochammad-syah](https://www.linkedin.com/in/mochammad-syah-5611092a6/)) 
 - **Instagram:** @rafa_syh(https://instagram.com/rafa_syh) 
 - **Email:** rafasyahdigital@gmail.com 
 
